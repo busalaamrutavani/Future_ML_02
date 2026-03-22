@@ -1,0 +1,26 @@
+# Python dependencies
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.venv/
+.ipynb_checkpoints/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Large binaries (Optional - these are small in this project, so we follow user preference)
+# *.pkl
+# *.joblib
+# *.h5
+# *.pth
+
+# Data files (Optional - these are small in this project)
+# *.csv
+
+# OS files
+.DS_Store
+Thumbs.db
+*.log
