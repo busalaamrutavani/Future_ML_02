@@ -11,14 +11,20 @@ env/
 .vscode/
 .idea/
 
-# Large binaries (Optional - these are small in this project, so we follow user preference)
-# *.pkl
-# *.joblib
-# *.h5
-# *.pth
+# ML Models (Hidden from GitHub)
+*.pkl
+*.joblib
+*.h5
+*.pth
 
-# Data files (Optional - these are small in this project)
-# *.csv
+# Data files (Hidden from GitHub)
+*.csv
+*.json
+!package.json
+!package-lock.json
+
+# Visualizations (Optional - keeping these for better GitHub preview)
+# !confusion_matrix.png
 
 # OS files
 .DS_Store
